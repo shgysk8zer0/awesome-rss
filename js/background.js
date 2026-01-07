@@ -32,7 +32,7 @@ async function openFeed({feed, target = 'current', service = 'rss', index = unde
 
 	switch (service) {
 	case 'feedly':
-		const feedly = new URL('https://feedly.com/i/subscription/feed/');
+		const feedly = new URL('https://feedly.com/i/subscription/feed%2F');
 		feedly.pathname += encodeURIComponent(feed);
 		url = feedly;
 		break;

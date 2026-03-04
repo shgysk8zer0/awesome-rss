@@ -20,7 +20,7 @@ check out the following labels:
 - [good first issue](https://github.com/shgysk8zer0/awesome-rss/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 - [Translations](https://github.com/shgysk8zer0/awesome-rss/issues?q=is%3Aissue+is%3Aopen+label%3ATranslations)
 
-Web extensions documentation may be found on [MDN](https://developer.mozilla.org/en-US/Add-ons/WebExtensions).
+Web extensions documentation may be found on [MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions).
 
 In order for any pull request to be merged into master, it **MUST** pass `npm test`.
 When you open a pull request, you will see its status reported. If your branch is
